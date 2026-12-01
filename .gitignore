@@ -1,0 +1,30 @@
+# Frontend dependencies & builds
+node_modules/
+dist/
+build/
+*.tsbuildinfo
+
+# Python virtual environments & cache
+venv/
+.venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Database & environment variables
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite
+*.sqlite3
+.env
+.env.*
+!.env.example
+
+# Office / OS temporary files
+~$*
+Thumbs.db
+.DS_Store
