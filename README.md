@@ -163,33 +163,35 @@ FastAPI backend, and the backend reads or writes the database.
 
 8. PROJECT FOLDER STRUCTURE
 ---------------------------
+## 8. Project Folder Structure
 
-  wardline/
-  |
-  +-- README.md
-  |
-  +-- backend/
-  |   +-- app/
-  |   |   +-- main.py          API routes and workflow rules
-  |   |   +-- models.py        Database models
-  |   |   +-- database.py      SQLite connection and sessions
-  |   |
-  |   +-- requirements.txt     Python dependencies
-  |   +-- .env.example         Example environment configuration
-  |   +-- README.md            Backend-specific instructions
-  |
-  +-- frontend/
-      +-- src/
-      |   +-- App.tsx          Main React application
-      |   +-- main.tsx         Frontend entry point
-      |   +-- styles.css       Visual design and responsive styles
-      |   +-- lib/
-      |       +-- api.ts       API request helper
-      |
-      +-- package.json         Node dependencies and scripts
-      +-- vite.config.ts       Vite development configuration
-      +-- index.html           Browser entry document
-
+```text
+wardline/
+│
+├── README.md
+│
+├── backend/
+│   ├── app/
+│   │   ├── main.py          # API routes and workflow rules
+│   │   ├── models.py        # Database models
+│   │   └── database.py      # SQLite connection and sessions
+│   │
+│   ├── requirements.txt     # Python dependencies
+│   ├── .env.example         # Example environment configuration
+│   └── README.md            # Backend-specific instructions
+│
+└── frontend/
+    ├── src/
+    │   ├── App.tsx          # Main React application
+    │   ├── main.tsx         # Frontend entry point
+    │   ├── styles.css       # Visual design and responsive styles
+    │   └── lib/
+    │       └── api.ts       # API request helper
+    │
+    ├── package.json         # Node dependencies and scripts
+    ├── vite.config.ts       # Vite development configuration
+    └── index.html           # Browser entry document
+```
 
 ## Run Locally
 
