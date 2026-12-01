@@ -121,7 +121,7 @@ must be resumed before it can be completed.
 
 6. SYSTEM ARCHITECTURE
 ----------------------
-
+```text
   +------------------------------+
   |       User's Browser         |
   |                              |
@@ -155,7 +155,7 @@ must be resumed before it can be completed.
 
 The browser does not connect directly to the database. It calls the
 FastAPI backend, and the backend reads or writes the database.
-
+```
 7. Stack
 ---------------------------
 - Backend: Python 3.12 + FastAPI + SQLite (`PRAGMA foreign_keys = ON`, transactional state machine, server-side SLA calculation, explainable priority scoring, immutable audit timeline)
