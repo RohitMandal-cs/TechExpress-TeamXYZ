@@ -121,10 +121,16 @@ export interface AuditEntry {
   action: string;
   entity_type: string;
   entity_id: number;
+  episode_id?: number | null;
   previous_state: string | null;
   new_state: string | null;
   detail: string;
   created_at: string;
+}
+
+export interface GlobalAuditRow extends AuditEntry {
+  episode_code: string;
+  patient_code: string;
 }
 
 export interface DischargeEpisode {
